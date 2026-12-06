@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letterfall — a falling-letter word game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #fdf6e3;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    width: min(1024px, 100vw);
+    height: auto;
+    display: block;
+    box-shadow: 0 8px 32px rgba(34, 34, 59, 0.25);
+    border-radius: 8px;
+    touch-action: manipulation;
+  }
+  p.note {
+    color: #5a5a72;
+    font-size: 13px;
+    margin: 10px 0 0;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <canvas id="board" width="1024" height="768" aria-label="Letterfall game board"></canvas>
+  <p class="note">Letterfall — letters fall in threes; spell real words to clear them. Keyboard: arrows + Space + C · Mouse: the buttons under the board.</p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
